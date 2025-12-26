@@ -3,20 +3,22 @@
 #include <unistd.h>
 #include  "lib.h"
 
-void print_n (IntArray n)
+void	print_n (IntArray n)
 {
-	size_t i;
+	size_t	i;
 
 	i = 0;
-	while(i < n.size)
+	while( i < n.size )
 	{
+	//to cancel
 		printf("%d ",n.data[i]);
 		i++;
 	}
+	//to cancel
 	printf("\n");
 }
 
-void ft_putstr(char *s)
+void	ft_putstr(char *s)
 {
 	int	i;
 
@@ -37,7 +39,7 @@ size_t	ft_len(int *n) { size_t	i;
 	return (i);
 }
 
-int max_n(int *n, size_t len)
+int	max_n(int *n, size_t len)
 {
 	int max;
 	size_t i;
@@ -57,7 +59,7 @@ int max_n(int *n, size_t len)
 	return (0);
 }
 
-void * ft_realloc(void *ptr,size_t old_size,size_t size)
+void	*ft_realloc(void *ptr,size_t old_size,size_t size)
 {
 	int *new_ptr;
 	
@@ -107,11 +109,10 @@ void	*ft_memcpy(void *dst, const void *src, size_t n)
 			dstcpy[i] = srccpy[i];
 			i++;
 		}
-	}
-	return (dst);
+	} return (dst);
 }
 
-int min_n(int *n, size_t len)
+int	min_n(int *n, size_t len)
 {
 	int min;
 	size_t i;	
